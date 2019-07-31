@@ -10,34 +10,34 @@
 
 ### 1-3 Screen Shot Samples
 * Splash
-![스플래시](https://github.com/IMHOSUNG/D2_Naver_TripInfo_RN/blob/master/Example/ScreenShot/splash.png)
+<img src=https://github.com/IMHOSUNG/D2_Naver_TripInfo_RN/blob/master/Example/ScreenShot/splash.png height="30%" width="30%">
 
 * Login
-![로그인](https://github.com/IMHOSUNG/D2_Naver_TripInfo_RN/blob/master/Example/ScreenShot/login.png)
+<img src=https://github.com/IMHOSUNG/D2_Naver_TripInfo_RN/blob/master/Example/ScreenShot/login.png height="30%" width="30%">
 
 * Home
-![홈](https://github.com/IMHOSUNG/D2_Naver_TripInfo_RN/blob/master/Example/ScreenShot/home.png)
+<img src=https://github.com/IMHOSUNG/D2_Naver_TripInfo_RN/blob/master/Example/ScreenShot/home.png height="30%" width="30%">
 
 * Create Tour
-![여행일지 생성](https://github.com/IMHOSUNG/D2_Naver_TripInfo_RN/blob/master/Example/ScreenShot/.png)
+<img src=https://github.com/IMHOSUNG/D2_Naver_TripInfo_RN/blob/master/Example/ScreenShot/createTour.png height="30%" width="30%">
 
 * Tour Info (Visit Information)
-![여행일지 정보](https://github.com/IMHOSUNG/D2_Naver_TripInfo_RN/blob/master/Example/ScreenShot/createTour.png)
+<img src=https://github.com/IMHOSUNG/D2_Naver_TripInfo_RN/blob/master/Example/ScreenShot/tourInfo.png height="30%" width="30%">
 
 * Tour Info (Map View)
-![마커](https://github.com/IMHOSUNG/D2_Naver_TripInfo_RN/blob/master/Example/ScreenShot/tourInfo.png)
+<img src=https://github.com/IMHOSUNG/D2_Naver_TripInfo_RN/blob/master/Example/ScreenShot/marker.png height="30%" width="30%">
 
 * Upload Tour Data
-![업로드](https://github.com/IMHOSUNG/D2_Naver_TripInfo_RN/blob/master/Example/ScreenShot/upload.png)
+<img src=https://github.com/IMHOSUNG/D2_Naver_TripInfo_RN/blob/master/Example/ScreenShot/upload.png height="30%" width="30%">
 
 * Share Tour with Friends
-![친구](https://github.com/IMHOSUNG/D2_Naver_TripInfo_RN/blob/master/Example/ScreenShot/friend.png)
+<img src=https://github.com/IMHOSUNG/D2_Naver_TripInfo_RN/blob/master/Example/ScreenShot/friend.png height="30%" width="30%">
 
 * Add or Delete Friend
-![친구추가](https://github.com/IMHOSUNG/D2_Naver_TripInfo_RN/blob/master/Example/ScreenShot/addFriend.png)
+<img src=https://github.com/IMHOSUNG/D2_Naver_TripInfo_RN/blob/master/Example/ScreenShot/addFriend.png height="30%" width="30%">
 
 * Search by Keyword or GPS
-![검색](https://github.com/IMHOSUNG/D2_Naver_TripInfo_RN/blob/master/Example/ScreenShot/search.png)
+<img src=https://github.com/IMHOSUNG/D2_Naver_TripInfo_RN/blob/master/Example/ScreenShot/search.jpg height="30%" width="30%">
 
 * Setting (Profile Image Change or Logout)
-![셋팅](https://github.com/IMHOSUNG/D2_Naver_TripInfo_RN/blob/master/Example/ScreenShot/setting.png)
+<img src=https://github.com/IMHOSUNG/D2_Naver_TripInfo_RN/blob/master/Example/ScreenShot/setting.png height="30%" width="30%">
